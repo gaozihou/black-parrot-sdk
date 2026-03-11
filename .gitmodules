@@ -46,13 +46,13 @@
     ignore = untracked
 [submodule "linux"]
     path = linux
-    url = https://github.com/black-parrot-sdk/bp-linux
-    branch = master
+    url = https://github.com/gaozihou/bp-linux
+    branch = bigblade-bp-linux
     ignore = untracked
 [submodule "opensbi"]
     path = opensbi
     url = https://github.com/black-parrot-sdk/opensbi
-    branch = blackparrot_mods
+    branch = master
     ignore = untracked
 [submodule "riscv-dv"]
     path = riscv-dv
